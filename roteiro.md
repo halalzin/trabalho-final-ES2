@@ -6,9 +6,8 @@
 **Regra que não pode quebrar:** não ler o roteiro. As falas abaixo são a *ideia* de cada bloco —
 cada um conta com as próprias palavras, olhando a plateia, não o papel.
 
-> **Assumption:** o padrão escolhido é **Factory Method** (mesmo tema do trabalho). Se o padrão
-> do grupo for outro, o esqueleto de 6 momentos e a divisão de tempo continuam valendo — só a
-> história muda.
+> **Assumption:** o padrão escolhido é **Factory Method**. Se o padrão for outro, o esqueleto de
+> 6 momentos e a divisão de tempo continuam valendo — só a história muda.
 
 ---
 
@@ -36,15 +35,14 @@ Regras dos slides, para não perder ponto: **uma palavra**, nada de frase, tópi
 print com texto ou diagrama com nome. O nome do padrão só no slide 12. O slide 15 é a exceção
 prevista (créditos).
 
-**Divisão sugerida (5 pessoas):** A narra 1–2 · B narra 3–4 · C narra 5–7 · D narra 8–11 ·
-E narra 12–14. Fecha com todos.
+**Trabalho individual:** um único apresentador narra os 15 slides em sequência.
 
 ---
 
 ## 2. Roteiro narrado
 
 ### Slide 1 — “Cida”
-**Tempo:** 0:00 – 0:50 · **Quem:** A
+**Tempo:** 0:00 – 0:50
 
 > Essa é a Dona Cida. Cinquenta e oito anos, mão calejada de quem passou a vida em pé, e uma
 > Kombi branca de mil novecentos e setenta e nove que ela chama de segunda casa.
@@ -54,7 +52,7 @@ E narra 12–14. Fecha com todos.
 > Quem passa na praça reconhece o cheiro antes de ver a Kombi.
 
 ### Slide 2 — “Pastel”
-**Tempo:** 0:50 – 1:30 · **Quem:** A
+**Tempo:** 0:50 – 1:30
 
 > E o sonho da Cida é simples: ela não quer depender de estar num lugar só.
 >
@@ -63,13 +61,13 @@ E narra 12–14. Fecha com todos.
 > vinte e quatro horas.
 
 ### Slide 3 — “Crescer”
-**Tempo:** 1:30 – 2:10 · **Quem:** B
+**Tempo:** 1:30 – 2:10
 
 > Então ela cresce. A primeira filial abre no bairro vizinho, e vende bem. Vende tão bem que a
 > segunda abre no centro. E aí começa um detalhe que ninguém previu.
 
 ### Slide 4 — “Bairros”
-**Tempo:** 2:10 – 3:20 · **Quem:** B
+**Tempo:** 2:10 – 3:20
 
 > O centro não quer pastel. O povo do centro quer tapioca.
 >
@@ -82,7 +80,7 @@ E narra 12–14. Fecha com todos.
 > crescer.
 
 ### Slide 5 — “Manual”
-**Tempo:** 3:20 – 4:20 · **Quem:** C
+**Tempo:** 3:20 – 4:20
 
 > E aí a Cida faz o que qualquer um faria. Ela escreve **um manual único** pra todas as lojas.
 >
@@ -92,7 +90,7 @@ E narra 12–14. Fecha com todos.
 > Tudo na mesma cozinha de treinamento. Tudo nas costas da mesma pessoa.
 
 ### Slide 6 — “Tudo”
-**Tempo:** 4:20 – 5:00 · **Quem:** C
+**Tempo:** 4:20 – 5:00
 
 > E a consequência é essa cena: uma cozinha só, tentando fazer tudo ao mesmo tempo. Três panelas,
 > três tempos, um cozinheiro.
@@ -100,7 +98,7 @@ E narra 12–14. Fecha com todos.
 > Cada prato novo obriga a reescrever o manual **inteiro** e retreinar **todo mundo** do zero.
 
 ### Slide 7 — “Queimou”
-**Tempo:** 5:00 – 5:50 · **Quem:** C
+**Tempo:** 5:00 – 5:50
 
 > E basta um funcionário confundir a página. O crepe sai frito como pastel. A tapioca racha no
 > meio. O cliente vai embora.
@@ -110,7 +108,7 @@ E narra 12–14. Fecha com todos.
 > a nota do pastel.
 
 ### Slide 8 — “Cansaço”
-**Tempo:** 5:50 – 6:40 · **Quem:** D
+**Tempo:** 5:50 – 6:40
 
 > Uma noite, a Cida senta na escada da Kombi fechada, com a luz de dentro apagada, e entende uma
 > coisa que ela vinha evitando.
@@ -122,7 +120,7 @@ E narra 12–14. Fecha com todos.
 > E mais.
 
 ### Slide 9 — “Separar”
-**Tempo:** 6:40 – 7:50 · **Quem:** D
+**Tempo:** 6:40 – 7:50
 
 > Naquela noite ela separa duas coisas que sempre estiveram grudadas na cabeça dela.
 >
@@ -134,7 +132,7 @@ E narra 12–14. Fecha com todos.
 > equipamento. E isso não pode ficar dentro do procedimento. Isso pertence à loja, não à marca.
 
 ### Slide 10 — “Fluxo”
-**Tempo:** 7:50 – 9:00 · **Quem:** D
+**Tempo:** 7:50 – 9:00
 
 > Então ela escreve um único caderno de operações. Seis passos fixos.
 >
@@ -146,7 +144,7 @@ E narra 12–14. Fecha com todos.
 > conhece o prato.
 
 ### Slide 11 — “Plug”
-**Tempo:** 9:00 – 9:50 · **Quem:** D
+**Tempo:** 9:00 – 9:50
 
 > Cada loja preenche aquele espaço com a sua receita. A Kombi do pastel preenche com pastel. A do
 > centro, com tapioca. A da faculdade, com crepe. A do bairro novo, com pão de queijo.
@@ -156,7 +154,7 @@ E narra 12–14. Fecha com todos.
 > contamina o outro. E a Cida, finalmente, pode dormir.
 
 ### Slide 12 — “Factory Method”
-**Tempo:** 9:50 – 12:00 · **Quem:** E
+**Tempo:** 9:50 – 12:00
 
 > O que a Cida fez, sem saber o nome, é o **Factory Method**. Deixa eu ligar cada peça da
 > história com uma peça do padrão.
@@ -189,7 +187,7 @@ E narra 12–14. Fecha com todos.
 > tocado: prato novo é classe nova, não edição de classe antiga. É o aberto/fechado na prática.
 
 ### Slide 13 — “Sim”
-**Tempo:** 12:00 – 13:00 · **Quem:** E
+**Tempo:** 12:00 – 13:00
 
 > Onde isso aparece em software de verdade?
 >
@@ -203,7 +201,7 @@ E narra 12–14. Fecha com todos.
 > varia — e você quer o processo fechado pra edição e aberto pra extensão.
 
 ### Slide 14 — “Não”
-**Tempo:** 13:00 – 13:50 · **Quem:** E
+**Tempo:** 13:00 – 13:50
 
 > E quando atrapalha?
 >

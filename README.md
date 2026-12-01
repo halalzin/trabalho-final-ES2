@@ -1,29 +1,35 @@
-# Trabalho Final — Padrões de Projeto (GoF)
+# Trabalho Final — Padrões de Projeto (GoF) — ES2
 
-Apresentacao do padrao **Factory Method** contada como historia, sem codigo.
+Apresentação do padrão **Factory Method** contada como história, sem código.
 
 - **Roteiro completo:** [`roteiro.md`](roteiro.md) — 15 slides, fala por fala, com tempos,
-  divisao por integrante, perguntas provaveis e checklist.
+  perguntas prováveis e checklist.
+- **Slides:** [`slides/factory-method.pdf`](slides/factory-method.pdf) — 15 slides, uma palavra cada.
+- **Fonte dos slides:** [`slides/index.html`](slides/index.html) — ilustrações vetoriais em SVG.
 
 ## Regra dos slides
 
-Cada slide tem no maximo **uma palavra** e mostra so a cena. O nome do padrao aparece apenas no
-slide da revelacao; o ultimo slide e a excecao de créditos.
+Cada slide tem no máximo **uma palavra** e mostra só a cena. O nome do padrão aparece apenas no
+slide da revelação; o último slide é a exceção de créditos.
 
-## Estrutura da historia (6 momentos)
+## Estrutura da história (6 momentos)
 
-1. **Personagem e cenario** — Dona Cida e a Kombi do pastel.
+1. **Personagem e cenário** — Dona Cida e a Kombi do pastel.
 2. **Problema** — a marca cresce e cada bairro quer um prato diferente.
-3. **Tentativa ingenua** — um manual unico que cresce ate quebrar.
+3. **Tentativa ingênua** — um manual único que cresce até quebrar.
 4. **Virada** — separar o procedimento fixo do prato que cada loja faz.
-5. **Revelacao** — Factory Method e a ligacao de cada elemento.
+5. **Revelação** — Factory Method e a ligação de cada elemento.
 6. **Moral** — onde aparece em software, quando vale e quando atrapalha.
 
 ## Integrantes
 
 | Nome |
 |---|
-| _(preencher)_ |
-| _(preencher)_ |
-| _(preencher)_ |
-| _(preencher)_ |
+| Gustavo Halal |
+
+## Como regerar o PDF
+
+```bash
+chrome --headless=new --no-pdf-header-footer \
+  --print-to-pdf=slides/factory-method.pdf slides/index.html
+```
