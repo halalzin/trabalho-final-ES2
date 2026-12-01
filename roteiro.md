@@ -1,14 +1,5 @@
 # Roteiro de slides — Factory Method
 
-**Entrega:** roteiro de apresentação (sem código).
-**Duração:** ~13 minutos de fala (limite 7–20).
-**Formato:** o grupo conta a história; o slide só mostra a cena, com no máximo uma palavra.
-**Regra que não pode quebrar:** não ler o roteiro. As falas abaixo são a *ideia* de cada bloco —
-cada um conta com as próprias palavras, olhando a plateia, não o papel.
-
-> **Assumption:** o padrão escolhido é **Factory Method**. Se o padrão for outro, o esqueleto de
-> 6 momentos e a divisão de tempo continuam valendo — só a história muda.
-
 ---
 
 ## 1. Quadro geral dos slides
@@ -34,8 +25,6 @@ cada um conta com as próprias palavras, olhando a plateia, não o papel.
 Regras dos slides, para não perder ponto: **uma palavra**, nada de frase, tópico, legenda, código,
 print com texto ou diagrama com nome. O nome do padrão só no slide 12. O slide 15 é a exceção
 prevista (créditos).
-
-**Trabalho individual:** um único apresentador narra os 15 slides em sequência.
 
 ---
 
@@ -220,10 +209,6 @@ prevista (créditos).
 > fontes estão no README do repositório. Perguntas?
 
 ---
-
-## 3. Ensaio: o que cada um precisa saber de cor
-
-Não decorar o texto — decorar **a resposta** para estas perguntas. É o que a banca cobra.
 
 **1. Qual problema o Factory Method resolve?**
 > Decide *qual objeto criar* sem que o código que usa o objeto precise conhecer a classe concreta.
